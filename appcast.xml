@@ -3,6 +3,15 @@
     <channel>
         <title>Kanvas</title>
         <item>
+            <title>0.3.27</title>
+            <pubDate>Wed, 02 Dec 2026 09:41:05 +0000</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>0.3.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://raw.githubusercontent.com/einareiriksson/Kanvas-release/main/Kanvas-0.3.27.dmg" length="6355196" type="application/octet-stream" sparkle:edSignature="su9ytxuFgiw9fWLzio0A7laRCP4URGvnx/CFx0zCQmnsfi65nTuL+yNU+KWkFiI8Ot/GmZTyupMdCH2vV4kcDA=="/>
+        </item>
+        <item>
             <title>0.3.26</title>
             <pubDate>Sun, 22 Nov 2026 21:28:36 +0000</pubDate>
             <sparkle:version>36</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://raw.githubusercontent.com/einareiriksson/Kanvas-release/main/Kanvas-0.3.25.dmg" length="6281384" type="application/octet-stream" sparkle:edSignature="KvSdz62DY9euG0eRA326RYwjNYkaaaR4rTEkEzIQot6Ulgy9iYEPp3FBzAYw9Bt0Tq8AsP+/NetlI8t4svaABQ=="/>
-        </item>
-        <item>
-            <title>0.3.24</title>
-            <pubDate>Sun, 22 Nov 2026 13:53:47 +0000</pubDate>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>0.3.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://raw.githubusercontent.com/einareiriksson/Kanvas-release/main/Kanvas-0.3.24.dmg" length="6280426" type="application/octet-stream" sparkle:edSignature="5W7/1ZE1S3mO9khuvnE5/GFn8OweqAvMBM6fRLdD9GawBp2oyHS7+QnO0ggfE271zcmxKz1KvbkKgCWZOl1XAA=="/>
         </item>
     </channel>
 </rss>
