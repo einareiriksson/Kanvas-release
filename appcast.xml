@@ -3,6 +3,15 @@
     <channel>
         <title>Kanvas</title>
         <item>
+            <title>0.3.30</title>
+            <pubDate>Sat, 12 Dec 2026 10:03:45 -0300</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>0.3.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://raw.githubusercontent.com/einareiriksson/Kanvas-release/main/Kanvas-0.3.30.dmg" length="6361816" type="application/octet-stream" sparkle:edSignature="kSyB0F2elO3wfYD7J81Ao5JruCc+JlSJvnFQvxbKyVZlv3r7N5zc77D7IrREL/ja9wpMsKiwjPl7+pOQjtAaCA=="/>
+        </item>
+        <item>
             <title>0.3.29</title>
             <pubDate>Thu, 03 Dec 2026 13:18:39 +0000</pubDate>
             <sparkle:version>39</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://raw.githubusercontent.com/einareiriksson/Kanvas-release/main/Kanvas-0.3.28.dmg" length="6352796" type="application/octet-stream" sparkle:edSignature="9rFl5HrtK6NpULKj7dhLqVObMY1EXGaozIbqEJfNmZwXOn/+n4tUqf/nBOV/X2djtnQhD21jn55TV3p7kULWBQ=="/>
-        </item>
-        <item>
-            <title>0.3.27</title>
-            <pubDate>Wed, 02 Dec 2026 09:41:05 +0000</pubDate>
-            <sparkle:version>37</sparkle:version>
-            <sparkle:shortVersionString>0.3.27</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://raw.githubusercontent.com/einareiriksson/Kanvas-release/main/Kanvas-0.3.27.dmg" length="6355196" type="application/octet-stream" sparkle:edSignature="su9ytxuFgiw9fWLzio0A7laRCP4URGvnx/CFx0zCQmnsfi65nTuL+yNU+KWkFiI8Ot/GmZTyupMdCH2vV4kcDA=="/>
         </item>
     </channel>
 </rss>
